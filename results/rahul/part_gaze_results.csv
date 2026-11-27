@@ -1,0 +1,14 @@
+model,features,mean_err,median_err
+GradBoost,gaze + face position/size,7.04,6.27
+GradBoost,gaze + face + head pose,7.11,6.29
+Ridge,gaze + face position/size,7.15,6.44
+Ridge,gaze + face + head pose,7.21,6.37
+RandomForest,gaze + face position/size,7.59,6.7
+RandomForest,gaze + face + head pose,7.68,6.69
+kNN,gaze + face position/size,7.78,6.84
+kNN,gaze + face + head pose,8.31,7.23
+GradBoost,gaze,9.5,8.49
+Ridge,gaze,9.51,8.53
+kNN,gaze,9.61,8.56
+RandomForest,gaze,9.68,8.61
+no correction,-,9.98,8.61

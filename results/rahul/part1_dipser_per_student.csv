@@ -1,0 +1,116 @@
+features,model,student,n,accuracy,balanced_acc
+-,majority class,group_01/experiment_03/subject_01,280,0.936,0.5
+-,majority class,group_01/experiment_03/subject_02,279,0.48,0.5
+-,majority class,group_01/experiment_03/subject_03,277,0.989,0.5
+-,majority class,group_01/experiment_03/subject_04,277,0.762,0.5
+-,majority class,group_01/experiment_03/subject_05,282,0.447,0.5
+gaze (distance from own median),threshold rule,group_01/experiment_03/subject_01,280,0.489,0.624
+gaze (distance from own median),threshold rule,group_01/experiment_03/subject_02,279,0.652,0.658
+gaze (distance from own median),threshold rule,group_01/experiment_03/subject_03,277,0.917,0.958
+gaze (distance from own median),threshold rule,group_01/experiment_03/subject_04,277,0.787,0.678
+gaze (distance from own median),threshold rule,group_01/experiment_03/subject_05,282,0.567,0.52
+gaze+head (distance from own median),threshold rule,group_01/experiment_03/subject_01,280,0.518,0.691
+gaze+head (distance from own median),threshold rule,group_01/experiment_03/subject_02,279,0.606,0.606
+gaze+head (distance from own median),threshold rule,group_01/experiment_03/subject_03,277,0.888,0.943
+gaze+head (distance from own median),threshold rule,group_01/experiment_03/subject_04,277,0.736,0.66
+gaze+head (distance from own median),threshold rule,group_01/experiment_03/subject_05,282,0.546,0.495
+gaze (raw),LogReg,group_01/experiment_03/subject_01,280,0.454,0.398
+gaze (raw),LogReg,group_01/experiment_03/subject_02,279,0.577,0.593
+gaze (raw),LogReg,group_01/experiment_03/subject_03,277,0.91,0.954
+gaze (raw),LogReg,group_01/experiment_03/subject_04,277,0.776,0.671
+gaze (raw),LogReg,group_01/experiment_03/subject_05,282,0.564,0.6
+gaze (raw),kNN,group_01/experiment_03/subject_01,280,0.482,0.361
+gaze (raw),kNN,group_01/experiment_03/subject_02,279,0.556,0.572
+gaze (raw),kNN,group_01/experiment_03/subject_03,277,0.964,0.982
+gaze (raw),kNN,group_01/experiment_03/subject_04,277,0.783,0.571
+gaze (raw),kNN,group_01/experiment_03/subject_05,282,0.553,0.591
+gaze (raw),RandomForest,group_01/experiment_03/subject_01,280,0.432,0.386
+gaze (raw),RandomForest,group_01/experiment_03/subject_02,279,0.602,0.617
+gaze (raw),RandomForest,group_01/experiment_03/subject_03,277,0.856,0.927
+gaze (raw),RandomForest,group_01/experiment_03/subject_04,277,0.736,0.624
+gaze (raw),RandomForest,group_01/experiment_03/subject_05,282,0.56,0.538
+gaze (raw),GradBoost,group_01/experiment_03/subject_01,280,0.443,0.366
+gaze (raw),GradBoost,group_01/experiment_03/subject_02,279,0.591,0.607
+gaze (raw),GradBoost,group_01/experiment_03/subject_03,277,0.921,0.96
+gaze (raw),GradBoost,group_01/experiment_03/subject_04,277,0.791,0.592
+gaze (raw),GradBoost,group_01/experiment_03/subject_05,282,0.578,0.603
+gaze (per-student norm),LogReg,group_01/experiment_03/subject_01,280,0.479,0.411
+gaze (per-student norm),LogReg,group_01/experiment_03/subject_02,279,0.649,0.661
+gaze (per-student norm),LogReg,group_01/experiment_03/subject_03,277,0.7,0.849
+gaze (per-student norm),LogReg,group_01/experiment_03/subject_04,277,0.794,0.724
+gaze (per-student norm),LogReg,group_01/experiment_03/subject_05,282,0.585,0.609
+gaze (per-student norm),kNN,group_01/experiment_03/subject_01,280,0.854,0.534
+gaze (per-student norm),kNN,group_01/experiment_03/subject_02,279,0.573,0.587
+gaze (per-student norm),kNN,group_01/experiment_03/subject_03,277,0.968,0.984
+gaze (per-student norm),kNN,group_01/experiment_03/subject_04,277,0.78,0.543
+gaze (per-student norm),kNN,group_01/experiment_03/subject_05,282,0.528,0.543
+gaze (per-student norm),RandomForest,group_01/experiment_03/subject_01,280,0.525,0.487
+gaze (per-student norm),RandomForest,group_01/experiment_03/subject_02,279,0.606,0.613
+gaze (per-student norm),RandomForest,group_01/experiment_03/subject_03,277,0.845,0.922
+gaze (per-student norm),RandomForest,group_01/experiment_03/subject_04,277,0.747,0.631
+gaze (per-student norm),RandomForest,group_01/experiment_03/subject_05,282,0.504,0.47
+gaze (per-student norm),GradBoost,group_01/experiment_03/subject_01,280,0.664,0.458
+gaze (per-student norm),GradBoost,group_01/experiment_03/subject_02,279,0.566,0.58
+gaze (per-student norm),GradBoost,group_01/experiment_03/subject_03,277,0.931,0.965
+gaze (per-student norm),GradBoost,group_01/experiment_03/subject_04,277,0.794,0.573
+gaze (per-student norm),GradBoost,group_01/experiment_03/subject_05,282,0.521,0.531
+gaze+head (raw),LogReg,group_01/experiment_03/subject_01,280,0.911,0.823
+gaze+head (raw),LogReg,group_01/experiment_03/subject_02,279,0.566,0.582
+gaze+head (raw),LogReg,group_01/experiment_03/subject_03,277,0.931,0.965
+gaze+head (raw),LogReg,group_01/experiment_03/subject_04,277,0.245,0.474
+gaze+head (raw),LogReg,group_01/experiment_03/subject_05,282,0.585,0.619
+gaze+head (raw),kNN,group_01/experiment_03/subject_01,280,0.861,0.589
+gaze+head (raw),kNN,group_01/experiment_03/subject_02,279,0.556,0.572
+gaze+head (raw),kNN,group_01/experiment_03/subject_03,277,0.964,0.982
+gaze+head (raw),kNN,group_01/experiment_03/subject_04,277,0.466,0.524
+gaze+head (raw),kNN,group_01/experiment_03/subject_05,282,0.564,0.603
+gaze+head (raw),RandomForest,group_01/experiment_03/subject_01,280,0.421,0.38
+gaze+head (raw),RandomForest,group_01/experiment_03/subject_02,279,0.584,0.598
+gaze+head (raw),RandomForest,group_01/experiment_03/subject_03,277,0.924,0.962
+gaze+head (raw),RandomForest,group_01/experiment_03/subject_04,277,0.238,0.49
+gaze+head (raw),RandomForest,group_01/experiment_03/subject_05,282,0.606,0.602
+gaze+head (raw),GradBoost,group_01/experiment_03/subject_01,280,0.521,0.408
+gaze+head (raw),GradBoost,group_01/experiment_03/subject_02,279,0.57,0.585
+gaze+head (raw),GradBoost,group_01/experiment_03/subject_03,277,0.949,0.974
+gaze+head (raw),GradBoost,group_01/experiment_03/subject_04,277,0.657,0.655
+gaze+head (raw),GradBoost,group_01/experiment_03/subject_05,282,0.574,0.599
+gaze+head (per-student norm),LogReg,group_01/experiment_03/subject_01,280,0.507,0.633
+gaze+head (per-student norm),LogReg,group_01/experiment_03/subject_02,279,0.656,0.665
+gaze+head (per-student norm),LogReg,group_01/experiment_03/subject_03,277,0.61,0.803
+gaze+head (per-student norm),LogReg,group_01/experiment_03/subject_04,277,0.693,0.632
+gaze+head (per-student norm),LogReg,group_01/experiment_03/subject_05,282,0.574,0.6
+gaze+head (per-student norm),kNN,group_01/experiment_03/subject_01,280,0.879,0.547
+gaze+head (per-student norm),kNN,group_01/experiment_03/subject_02,279,0.577,0.592
+gaze+head (per-student norm),kNN,group_01/experiment_03/subject_03,277,0.939,0.969
+gaze+head (per-student norm),kNN,group_01/experiment_03/subject_04,277,0.794,0.589
+gaze+head (per-student norm),kNN,group_01/experiment_03/subject_05,282,0.543,0.577
+gaze+head (per-student norm),RandomForest,group_01/experiment_03/subject_01,280,0.575,0.695
+gaze+head (per-student norm),RandomForest,group_01/experiment_03/subject_02,279,0.595,0.607
+gaze+head (per-student norm),RandomForest,group_01/experiment_03/subject_03,277,0.874,0.936
+gaze+head (per-student norm),RandomForest,group_01/experiment_03/subject_04,277,0.729,0.609
+gaze+head (per-student norm),RandomForest,group_01/experiment_03/subject_05,282,0.518,0.482
+gaze+head (per-student norm),GradBoost,group_01/experiment_03/subject_01,280,0.671,0.514
+gaze+head (per-student norm),GradBoost,group_01/experiment_03/subject_02,279,0.595,0.61
+gaze+head (per-student norm),GradBoost,group_01/experiment_03/subject_03,277,0.942,0.971
+gaze+head (per-student norm),GradBoost,group_01/experiment_03/subject_04,277,0.787,0.589
+gaze+head (per-student norm),GradBoost,group_01/experiment_03/subject_05,282,0.5,0.492
+gaze+head+face position (raw),LogReg,group_01/experiment_03/subject_01,280,0.161,0.552
+gaze+head+face position (raw),LogReg,group_01/experiment_03/subject_02,279,0.581,0.596
+gaze+head+face position (raw),LogReg,group_01/experiment_03/subject_03,277,0.35,0.672
+gaze+head+face position (raw),LogReg,group_01/experiment_03/subject_04,277,0.238,0.5
+gaze+head+face position (raw),LogReg,group_01/experiment_03/subject_05,282,0.557,0.592
+gaze+head+face position (raw),kNN,group_01/experiment_03/subject_01,280,0.35,0.291
+gaze+head+face position (raw),kNN,group_01/experiment_03/subject_02,279,0.556,0.572
+gaze+head+face position (raw),kNN,group_01/experiment_03/subject_03,277,0.643,0.819
+gaze+head+face position (raw),kNN,group_01/experiment_03/subject_04,277,0.783,0.551
+gaze+head+face position (raw),kNN,group_01/experiment_03/subject_05,282,0.56,0.599
+gaze+head+face position (raw),RandomForest,group_01/experiment_03/subject_01,280,0.086,0.382
+gaze+head+face position (raw),RandomForest,group_01/experiment_03/subject_02,279,0.602,0.616
+gaze+head+face position (raw),RandomForest,group_01/experiment_03/subject_03,277,0.051,0.52
+gaze+head+face position (raw),RandomForest,group_01/experiment_03/subject_04,277,0.238,0.5
+gaze+head+face position (raw),RandomForest,group_01/experiment_03/subject_05,282,0.546,0.582
+gaze+head+face position (raw),GradBoost,group_01/experiment_03/subject_01,280,0.246,0.365
+gaze+head+face position (raw),GradBoost,group_01/experiment_03/subject_02,279,0.588,0.603
+gaze+head+face position (raw),GradBoost,group_01/experiment_03/subject_03,277,0.664,0.83
+gaze+head+face position (raw),GradBoost,group_01/experiment_03/subject_04,277,0.296,0.522
+gaze+head+face position (raw),GradBoost,group_01/experiment_03/subject_05,282,0.564,0.601

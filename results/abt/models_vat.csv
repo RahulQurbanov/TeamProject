@@ -1,0 +1,4 @@
+model,accuracy,roc_auc
+majority class (in frame),0.6390916463909164,0.5
+head position and size only,0.616382806163828,0.5567258883248731
++ predicted gaze,0.643146796431468,0.6181144128215366

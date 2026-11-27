@@ -1,0 +1,53 @@
+model,features,bin,mean_err
+no correction,-,0-10,9.57
+no correction,-,10-20,9.42
+no correction,-,20-30,10.34
+no correction,-,>30,12.08
+Ridge,gaze,0-10,8.87
+Ridge,gaze,10-20,8.98
+Ridge,gaze,20-30,10.03
+Ridge,gaze,>30,11.89
+kNN,gaze,0-10,9.05
+kNN,gaze,10-20,9.1
+kNN,gaze,20-30,10.03
+kNN,gaze,>30,11.88
+RandomForest,gaze,0-10,9.11
+RandomForest,gaze,10-20,9.17
+RandomForest,gaze,20-30,10.11
+RandomForest,gaze,>30,12.01
+GradBoost,gaze,0-10,9.0
+GradBoost,gaze,10-20,9.09
+GradBoost,gaze,20-30,9.88
+GradBoost,gaze,>30,11.42
+Ridge,gaze + face position/size,0-10,6.74
+Ridge,gaze + face position/size,10-20,6.79
+Ridge,gaze + face position/size,20-30,7.79
+Ridge,gaze + face position/size,>30,8.05
+kNN,gaze + face position/size,0-10,7.55
+kNN,gaze + face position/size,10-20,7.33
+kNN,gaze + face position/size,20-30,8.24
+kNN,gaze + face position/size,>30,8.79
+RandomForest,gaze + face position/size,0-10,7.32
+RandomForest,gaze + face position/size,10-20,7.18
+RandomForest,gaze + face position/size,20-30,8.02
+RandomForest,gaze + face position/size,>30,8.63
+GradBoost,gaze + face position/size,0-10,6.8
+GradBoost,gaze + face position/size,10-20,6.77
+GradBoost,gaze + face position/size,20-30,7.53
+GradBoost,gaze + face position/size,>30,7.45
+Ridge,gaze + face + head pose,0-10,6.79
+Ridge,gaze + face + head pose,10-20,6.8
+Ridge,gaze + face + head pose,20-30,7.89
+Ridge,gaze + face + head pose,>30,8.19
+kNN,gaze + face + head pose,0-10,8.04
+kNN,gaze + face + head pose,10-20,7.9
+kNN,gaze + face + head pose,20-30,8.72
+kNN,gaze + face + head pose,>30,9.48
+RandomForest,gaze + face + head pose,0-10,7.4
+RandomForest,gaze + face + head pose,10-20,7.22
+RandomForest,gaze + face + head pose,20-30,8.16
+RandomForest,gaze + face + head pose,>30,8.8
+GradBoost,gaze + face + head pose,0-10,6.87
+GradBoost,gaze + face + head pose,10-20,6.82
+GradBoost,gaze + face + head pose,20-30,7.62
+GradBoost,gaze + face + head pose,>30,7.59

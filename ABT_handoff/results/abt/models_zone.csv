@@ -1,0 +1,8 @@
+features,accuracy,macro_f1
+majority class,0.3902777777777778,0.14035964035964035
+head position only (split by looker),0.12222222222222222,0.0968799160206142
+position + predicted gaze (split by looker),0.22916666666666666,0.17349412470653514
+position + annotated direction (upper bound) (split by looker),0.2611111111111111,0.18493713863142805
+head position only (split by segment),0.8375,0.8307667708752535
+position + predicted gaze (split by segment),0.8236111111111111,0.829320559969507
+position + annotated direction (upper bound) (split by segment),0.8666666666666667,0.8640897095410804

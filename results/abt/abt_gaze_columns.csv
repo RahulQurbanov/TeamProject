@@ -1,0 +1,17 @@
+column,role
+file,id
+participant,group
+pred_gaze_yaw,feature
+pred_gaze_pitch,feature
+est_head_yaw,feature
+est_head_pitch,feature
+est_head_roll,feature
+face_w_rel,feature
+face_cx_rel,feature
+face_cy_rel,feature
+face_conf,feature
+abs_head_yaw_bin,reference
+head_yaw,reference
+distance_cm,reference
+gaze_yaw,target
+gaze_pitch,target

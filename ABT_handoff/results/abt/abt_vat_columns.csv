@@ -1,0 +1,14 @@
+column,role
+image,id
+show,group
+clip,group
+head_cx_rel,feature
+head_cy_rel,feature
+head_w_rel,feature
+head_h_rel,feature
+pred_gaze_yaw,feature
+pred_gaze_pitch,feature
+in_frame,target
+gaze_x_rel,target
+gaze_y_rel,target
+split,reference

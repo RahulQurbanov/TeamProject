@@ -1,0 +1,19 @@
+method,calib_blocks,accuracy,macro_f1,balanced_acc,zone_coverage
+majority class,0,0.194,0.117,0.149,0.0
+RandomForest global (unseen student),0,0.236,0.16,0.167,0.0
+majority class,1,0.322,0.277,0.275,0.697
+nearest centroid (own calibration),1,0.478,0.373,0.407,0.697
+kNN (own calibration),1,0.428,0.336,0.37,0.697
+RandomForest global + own calibration,1,0.389,0.298,0.34,0.697
+majority class,2,0.539,0.412,0.428,0.764
+nearest centroid (own calibration),2,0.481,0.377,0.412,0.764
+kNN (own calibration),2,0.506,0.392,0.412,0.764
+RandomForest global + own calibration,2,0.453,0.348,0.378,0.764
+majority class,3,0.586,0.468,0.479,0.764
+nearest centroid (own calibration),3,0.478,0.373,0.405,0.764
+kNN (own calibration),3,0.494,0.386,0.408,0.764
+RandomForest global + own calibration,3,0.456,0.352,0.377,0.764
+majority class,5,0.586,0.468,0.479,0.764
+nearest centroid (own calibration),5,0.483,0.379,0.409,0.764
+kNN (own calibration),5,0.514,0.409,0.424,0.764
+RandomForest global + own calibration,5,0.472,0.368,0.39,0.764

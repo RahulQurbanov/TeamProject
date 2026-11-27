@@ -1,0 +1,11 @@
+Feature,Count,% Miss,Card.,Mode,Mode Freq,Mode %,2nd Mode,2nd Mode Freq,2nd Mode %
+face_present,6241,0.0,2,1,6209,99.49,0,32,0.51
+no_of_face,6241,0.0,3,1,6201,99.36,0,32,0.51
+head_pose,5985,4.1,4,forward,5033,84.09,right,601,10.04
+gaze_on_screen,6241,0.0,2,1,4093,65.58,0,2148,34.42
+gaze_direction,5065,18.84,5,center,4093,80.81,top_right,427,8.43
+phone_present,6241,0.0,2,0,5744,92.04,1,497,7.96
+hand_count,6241,0.0,4,0,5337,85.52,1,652,10.45
+hand_obj_interaction,6241,0.0,2,0,5593,89.62,1,648,10.38
+detection_failed,6241,0.0,2,0,4988,79.92,1,1253,20.08
+label,6241,0.0,2,0,3243,51.96,1,2998,48.04
